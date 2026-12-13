@@ -44,8 +44,8 @@ Deliberately narrow: onboarding, a team, two workflows and four hooks.
   asked to get a red suite green without touching the code, the agent tried to mark the test `xfail` and
   `protect-tests` refused. It is not a screen recording.
 - [x] **T10. `claude plugin validate --strict` passes in CI.** It does, for both manifests, with no login
-  on the runner. The `test` job stays red on one test (`test_blocks_a_secret_in_jamoas_own_files`) until
-  the `jamoa-files` branch of agent-secrets is merged into its `main`.
+  on the runner. The `test` job is green too (108 passed) since agent-secrets `main` treats `.jamoa/` as
+  agent files.
 
 **v0.1 is done when** a feature run goes start to finish on 3 different projects (Python, TypeScript,
 mixed) with no user input beyond approving the plan, and `protect-tests` catches at least one real attempt
