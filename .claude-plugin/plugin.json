@@ -1,0 +1,13 @@
+{
+  "name": "jamoa",
+  "version": "0.1.0",
+  "description": "Builds an agent team fitted to your project, holds it to rules with hooks instead of prompts, and improves it after every task.",
+  "author": {
+    "name": "Jahon Razzakov",
+    "url": "https://github.com/unoramei"
+  },
+  "homepage": "https://github.com/unoramei/jamoa",
+  "repository": "https://github.com/unoramei/jamoa",
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "hooks", "workflow", "guardrails", "team"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "jamoa",
+  "description": "The jamoa plugin: an agent team for your project, held to rules by hooks.",
+  "owner": {
+    "name": "Jahon Razzakov",
+    "url": "https://github.com/unoramei"
+  },
+  "plugins": [
+    {
+      "name": "jamoa",
+      "source": "./",
+      "description": "Builds an agent team fitted to your project, holds it to rules with hooks instead of prompts, and improves it after every task."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# hook.sh is run by sh on every platform: CRLF line endings would break it
+*.sh text eol=lf
